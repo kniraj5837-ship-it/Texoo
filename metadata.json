@@ -1,0 +1,6 @@
+{
+  "name": "VoxStudio AI - Pro Text-to-Speech & Voice Studio",
+  "description": "Studio-grade Text-to-Speech app with natural AI voices, dual-speaker dialogue, custom vocal expressions, speed & pitch controls, audio visualizer, and export to WAV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
